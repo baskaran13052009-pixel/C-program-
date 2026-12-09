@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main() {
+    int n, first, second, third;
+
+    printf("Enter three-digit number: ");
+    scanf("%d", &n);
+
+    first = n / 100;
+    second = (n / 10) % 10;
+    third = n % 10;
+
+    printf("First digit = %d\n", first);
+    printf("Second digit = %d\n", second);
+    printf("Third digit = %d\n", third);
+
+    return 0;
+}
