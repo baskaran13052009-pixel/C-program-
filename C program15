@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main() {
+    int n, first, middle, last, result;
+
+    printf("Enter three-digit number: ");
+    scanf("%d", &n);
+
+    first = n / 100;
+    middle = (n / 10) % 10;
+    last = n % 10;
+
+    result = last*100 + middle*10 + first;
+
+    printf("After swapping = %d", result);
+
+    return 0;
+}
