@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+int main() {
+    int n, hundreds, tens, ones;
+
+    printf("Enter three-digit number: ");
+    scanf("%d", &n);
+
+    hundreds = (n / 100) * 100;
+    tens = ((n / 10) % 10) * 10;
+    ones = n % 10;
+
+    printf("Hundreds place = %d\n", hundreds);
+    printf("Tens place = %d\n", tens);
+    printf("Ones place = %d\n", ones);
+
+    printf("Sum = %d", hundreds+tens+ones);
+
+    return 0;
+}
