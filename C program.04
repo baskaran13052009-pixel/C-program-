@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main() {
+    float salary, hra, da, gross;
+
+    printf("Enter basic salary: ");
+    scanf("%f", &salary);
+
+    hra = salary * 0.20;
+    da = salary * 0.10;
+
+    gross = salary + hra + da;
+
+    printf("HRA = %.2f\n", hra);
+    printf("DA = %.2f\n", da);
+    printf("Gross Salary = %.2f\n", gross);
+
+    return 0;
+}
